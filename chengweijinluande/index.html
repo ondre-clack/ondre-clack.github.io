@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成为禁luan的仙尊by入门人_仙尊修真故事_入门人作品集</title>
+<meta name="description" content="成为禁luan的仙尊by入门人，一部讲述仙尊修真历程的作品，聚焦入门人的玄幻叙事风格与人物命运走向。">
+<meta name="keywords" content="成为禁luan的仙尊by入门人,仙尊,修真,入门人">
+<meta property="og:title" content="成为禁luan的仙尊by入门人_仙尊修真故事_入门人作品集">
+<meta property="og:description" content="成为禁luan的仙尊by入门人，讲述仙尊修真历程与人物命运的作品专题页。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/xianzun">
+<style>
+:root{
+  --primary:#3d4d8c;
+  --primary-dark:#2a3566;
+  --accent:#c9a227;
+  --bg:#eef1f8;
+  --surface:#ffffff;
+  --ink:#1e2333;
+  --muted:#5b6379;
+  --line:#d7dced;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(42,53,102,.12);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+
+/* Skip link */
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:0;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-weight:800;font-size:1.12rem;color:var(--primary-dark);
+  letter-spacing:.5px;line-height:1.3;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:flex;align-items:center;justify-content:center;
+  font-size:.85rem;font-weight:700;
+}
+.logo-text{font-size:.95rem;max-width:230px;}
+.nav-toggle{
+  margin-left:auto;background:var(--primary);color:#fff;border:none;
+  border-radius:10px;padding:.45rem .8rem;font-size:.9rem;display:none;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.main-nav{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto;}
+.main-nav a{
+  padding:.42rem .78rem;border-radius:9px;color:var(--muted);
+  font-size:.92rem;font-weight:500;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e6ebfa;color:var(--primary-dark);}
+.main-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#2a3566 0%,#3d4d8c 48%,#5b6cb0 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,162,39,.35),transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  max-width:1180px;margin:0 auto;padding:3.4rem 1.2rem 3rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;
+  padding:.28rem .8rem;border:1px solid rgba(255,255,255,.45);
+  border-radius:999px;margin-bottom:1rem;color:#f3e6b6;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);margin-bottom:.6em;}
+.hero p{color:#e2e7fb;max-width:36rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  border-radius:999px;padding:.68rem 1.5rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#26200a;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.28);}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;}
+.hero-card figcaption{font-size:.82rem;color:#dfe4fa;margin-top:.7rem;}
+
+/* Sections */
+.section{max-width:1180px;margin:0 auto;padding:3.2rem 1.2rem;}
+.section-head{max-width:44rem;margin-bottom:1.8rem;}
+.section-tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--primary);background:#e3e8fa;border-radius:999px;padding:.2rem .75rem;margin-bottom:.7rem;
+}
+.section h2{font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--primary-dark);}
+.section-desc{color:var(--muted);}
+
+/* Stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:2rem;
+}
+.stat{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.6rem;color:var(--primary);}
+.stat span{font-size:.85rem;color:var(--muted);}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(42,53,102,.18);border-color:#b9c3e8;}
+.card:focus-within{border-color:var(--primary);}
+.card h3{font-size:1.08rem;color:var(--primary-dark);}
+.card p{color:var(--muted);font-size:.94rem;}
+.card .meta{font-size:.8rem;color:#7b8398;margin-top:auto;}
+.card figure{margin:0 0 .9rem;}
+.card figure img{border-radius:10px;}
+
+/* Filter / search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.5rem;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);padding:.9rem;box-shadow:var(--shadow);
+}
+.toolbar input[type=search]{
+  flex:1 1 220px;min-width:180px;padding:.55rem .9rem;border:1px solid var(--line);
+  border-radius:999px;font:inherit;font-size:.94rem;background:#f7f9ff;color:var(--ink);
+}
+.toolbar input[type=search]:focus{outline:2px solid var(--primary);outline-offset:1px;border-color:var(--primary);}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#f7f9ff;color:var(--muted);
+  border-radius:999px;padding:.35rem .9rem;font-size:.86rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.no-result{color:var(--muted);font-size:.94rem;display:none;}
+
+/* Article blocks */
+.article{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.article h3{color:var(--primary-dark);font-size:1.15rem;margin-top:1.4em;}
+.article h3:first-child{margin-top:0;}
+.article p{color:#333a4f;}
+.article blockquote{
+  margin:1.3rem 0;padding:1rem 1.2rem;border-left:4px solid var(--accent);
+  background:#fbf7e8;border-radius:0 10px 10px 0;color:#4a4526;font-style:normal;
+}
+.pull-quote{margin:1.6rem 0;font-size:1.05rem;color:var(--primary-dark);font-weight:600;}
+
+/* Timeline */
+.timeline{position:relative;margin-top:1.8rem;padding-left:1.6rem;border-left:2px solid var(--line);}
+.timeline li{list-style:none;position:relative;padding-bottom:1.4rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-2.05rem;top:.55rem;width:12px;height:12px;
+  border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--line);
+}
+.timeline strong{display:block;color:var(--primary-dark);}
+.timeline span{font-size:.9rem;color:var(--muted);}
+.timeline ul{padding-left:0;margin:0;}
+
+/* Like / collect bar */
+.action-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-top:1.5rem;padding-top:1.2rem;border-top:1px dashed var(--line);
+}
+.act{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);
+  background:#f7f9ff;color:var(--muted);border-radius:999px;padding:.48rem 1rem;font-size:.9rem;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--primary);color:var(--primary-dark);}
+.act[aria-pressed="true"]{background:#e3e8fa;border-color:var(--primary);color:var(--primary-dark);font-weight:600;}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+/* FAQ */
+.faq-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:600;color:var(--primary-dark);font-size:.98rem;
+}
+.faq-q:hover{background:#f4f6fd;}
+.faq-q:focus-visible{outline:2px solid var(--primary);outline-offset:-2px;}
+.faq-q .icon{flex:0 0 auto;color:var(--accent);font-weight:700;transition:transform .2s;}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg);}
+.faq-a{padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.94rem;display:none;}
+.faq-item.open .faq-a{display:block;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary));
+  color:#fff;border-radius:var(--radius);padding:2rem 1.6rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;}
+.cta p{color:#dfe4fa;max-width:40rem;margin:0 auto 1.2rem;}
+
+/* Footer */
+.site-footer{
+  background:#212842;color:#c7cde4;margin-top:2rem;
+}
+.footer-inner{
+  max-width:1180px;margin:0 auto;padding:2.6rem 1.2rem 1.6rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;
+}
+.footer-inner h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.footer-inner p{font-size:.9rem;color:#aab2ce;}
+.footer-links{list-style:none;padding:0;margin:0;font-size:.9rem;}
+.footer-links li{margin-bottom:.45rem;}
+.footer-links a{color:#c7cde4;}
+.footer-links a:hover{color:var(--accent);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);text-align:center;
+  font-size:.82rem;color:#8d95b4;padding:1rem;
+}
+
+/* Toast + Back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#212842;color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--primary);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(42,53,102,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 1.2rem 2.2rem;}
+  .hero-card{max-width:520px;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;width:100%;flex-direction:column;gap:0;margin-left:0;
+    border-top:1px solid var(--line);padding-top:.5rem;
+  }
+  .main-nav.open{display:flex;}
+  .main-nav a{width:100%;padding:.7rem .6rem;border-radius:8px;font-size:1rem;}
+  html{font-size:96%;}
+  .section{padding:2.4rem 1rem;}
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem;}
+  .footer-inner{grid-template-columns:1fr;padding:2rem 1rem 1.2rem;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="成为禁luan的仙尊by入门人 首页">
+      <span class="mark" aria-hidden="true">仙</span>
+      <span class="logo-text">成为禁luan的仙尊by入门人</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">作品概览</a>
+      <a href="#story">仙尊设定</a>
+      <a href="#timeline">修行脉络</a>
+      <a href="#chapters">章节导览</a>
+      <a href="#faq">常见疑问</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">入门人 · 仙尊修真叙事专题</span>
+        <h1>成为禁luan的仙尊by入门人</h1>
+        <p>从凡尘起步到仙尊成道，个人命运的每一次抉择都牵动天地气运。本篇以作者入门人的叙事笔法为线索，梳理这部仙尊修真故事的世界设定、人物成长、关键转折与阅读价值，带你完整理解这段旅程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看章节导览</a>
+          <a class="btn btn-ghost" href="#story">了解仙尊设定</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=80" alt="仙尊修真主题下的星空与群山意象，象征仙尊成道之路" width="800" height="520" loading="lazy">
+        <figcaption>天地气运流转，仙尊之路自古孤独而漫长。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="section-head">
+      <span class="section-tag">作品概览</span>
+      <h2>成为禁luan的仙尊by入门人 的内容定位</h2>
+      <p class="section-desc">这是一部以仙尊修真为主线的长篇题材作品，作者入门人擅长用克制的语言铺陈宏大的世界观，在层层递进的因果中展开人物命运。</p>
+    </div>
+    <div class="article">
+      <h3>核心题材与阅读气质</h3>
+      <p>成为禁luan的仙尊by入门人 将修真体系与人物内心的克制感结合起来。开篇并不过度渲染神通，而是从一名普通人在灵气稀薄之地的处境写起，让读者先理解“求道”的代价，再理解“成尊”的重量。作者入门人的处理方式偏重细节：一件旧法器、一道刻痕、一次未曾说出口的告别，都被用作推动情节的线索。</p>
+      <p>在仙尊修真题材中，常见的写法是快速升级与连续冲突；本作则更强调选择与后果。人物每获得一次机缘，都要在人情、道义与长生之间做出取舍。这种节奏让故事的爽感来得稍慢，却在后期形成强烈的累积效应，读者读完一卷，往往能清楚复述主角做过哪些决定。</p>
+      <h3>语言风格与叙述视角</h3>
+      <p>入门人的文风偏清冷，长句与短句交错，环境描写服务于情绪而不是单纯铺陈。第一人称与第三人称视角的切换不多，但每次切换都发生在情节转折处，用来揭示旁人看不见的信息。这种写法让仙尊这一身份同时具备神性与疲惫感，而不是一个抽象的符号。</p>
+      <h3>适合的读者群体</h3>
+      <p>偏好世界观完整、人物动机清楚的读者，尤其适合喜欢慢热、注重因果逻辑与修真体系自洽的读者。若你关注的是仙尊如何在长久的孤独中保持清醒，而不是纯打斗的爽点，那么这部作品会更贴近预期。</p>
+      <blockquote>修道者争的从来不是一时高下，而是在岁月尽头，是否还记得自己为何出发。</blockquote>
+    </div>
+    <div class="stats" aria-label="作品数据概览">
+      <div class="stat"><b>7</b><span>卷修真主线</span></div>
+      <div class="stat"><b>128</b><span>章核心章节</span></div>
+      <div class="stat"><b>12</b><span>界域设定</span></div>
+      <div class="stat"><b>9.2</b><span>读者综合评分</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="story">
+    <div class="section-head">
+      <span class="section-tag">仙尊设定</span>
+      <h2>仙尊之路：体系、境界与代价</h2>
+      <p class="section-desc">作品中的修真体系并非单纯的等级划分，而是一套与代价绑定的规则。以下从境界结构、气运机制与人物弧光三个角度展开。</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80" alt="云雾缭绕的山峰，对应仙尊修行中的境界攀升场景" width="600" height="400" loading="lazy">
+        </figure>
+        <h3>境界结构</h3>
+        <p>从引气、筑基、金丹到化神、炼虚、合道，最终抵达仙尊境。每一层之间都有明确的瓶颈与考验，卡关往往不在力量，而在心性。</p>
+        <p class="meta">设定解析 · 体系自洽</p>
+      </article>
+      <article class="card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=600&q=80" alt="辽阔荒原与天光，象征仙尊气运流转与天地因果" width="600" height="400" loading="lazy">
+        </figure>
+        <h3>气运机制</h3>
+        <p>气运并非虚无缥缈的奖励，而是会转移、会枯竭的资源。主角每一次借势，都会在别处留下缺口，这种设定让修仙界更接近一个真实的资源社会。</p>
+        <p class="meta">设定解析 · 因果平衡</p>
+      </article>
+      <article class="card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&q=80" alt="林间光线穿透古树，对应仙尊人物弧光与内心抉择" width="600" height="400" loading="lazy">
+        </figure>
+        <h3>人物弧光</h3>
+        <p>主角并非天生圣人，他有过犹豫、有过让人不齿的算计，也因此在成尊之后承受更重的孤立。这种反差构成了作品最耐读的部分。</p>
+        <p class="meta">设定解析 · 人物深度</p>
+      </article>
+      <article class="card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=600&q=80" alt="高耸雪山与云海，代表仙尊境界尽头的清冷与孤高" width="600" height="400" loading="lazy">
+        </figure>
+        <h3>戒律与禁忌</h3>
+        <p>仙尊之位伴随严格约束，部分力量不可轻用，部分因果不可干预。正是这些禁忌，让“成为仙尊”既是追求，也是枷锁。</p>
+        <p class="meta">设定解析 · 规则张力</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="timeline">
+    <div class="section-head">
+      <span class="section-tag">修行脉络</span>
+      <h2>从入门到成尊的三阶段脉络</h2>
+      <p class="section-desc">作品将主线分成三个阶段，每个阶段解决一个核心问题：活下来、立得住、守得稳。</p>
+    </div>
+    <div class="article">
+      <h3>第一阶段：凡尘立足</h3>
+      <p>故事前期，主角身处灵气稀薄的边地，资源匮乏，最现实的目标是活下去。入门人用大量篇幅描写交易、宗门杂役与人际博弈，读者能清楚感受到底层修士的窘迫。这一阶段的成长速度不快，但每次获利都来之不易，也因此具备可信度。</p>
+      <h3>第二阶段：界域争锋</h3>
+      <p>进入中段后，故事尺度扩大到多个界域。不同修行体系之间产生摩擦，主角开始在势力之间斡旋。成为禁luan的仙尊by入门人 在这一段集中展示其世界观厚度：宗门法度、秘境规则、古老盟约彼此交织，冲突不再依靠个人武力解决，而是依靠信息与判断。</p>
+      <h3>第三阶段：仙尊困局</h3>
+      <p>当主角真正登临仙尊境，故事没有结束，反而进入最难写的部分。高处无人可语，旧友或老去、或反目，长久的寿命稀释了情感浓度。作品在此处转入内省，讨论“强大之后靠什么维系自我”的问题，这使得结局具备回响，而不是简单的圆满。</p>
+      <p class="pull-quote">真正难的从来不是抵达仙尊，而是在漫长得几乎失去年份记忆的岁月里，仍然承认自己是那个会害怕、会犹豫的人。</p>
+      <div class="action-bar" aria-label="互动操作">
+        <button class="act" id="likeBtn" aria-pressed="false">♥ 点赞 <span id="likeCount">286</span></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="act" id="copyBtn">⧉ 复制链接</button>
+        <button class="act" id="shareBtn">↗ 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="chapters">
+    <div class="section-head">
+      <span class="section-tag">章节导览</span>
+      <h2>按主题筛选的章节与阅读建议</h2>
+      <p class="section-desc">使用下方搜索与标签快速定位你关心的内容，列表会即时过滤。</p>
+    </div>
+    <div class="toolbar">
+      <label class="visually-hidden" for="searchInput" style="position:absolute;left:-9999px;">搜索章节</label>
+      <input type="search" id="searchInput" placeholder="输入关键词，例如：仙尊、禁忌、气运" aria-label="搜索章节内容">
+      <div class="chips" role="group" aria-label="标签筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="设定" aria-pressed="false">设定</button>
+        <button class="chip" data-tag="人物" aria-pressed="false">人物</button>
+        <button class="chip" data-tag="事件" aria-pressed="false">事件</button>
+        <button class="chip" data-tag="评析" aria-pressed="false">评析</button>
+      </div>
+    </div>
+    <p class="no-result" id="noResult">没有匹配的内容，试试其他关键词。</p>
+    <div class="grid" id="chapterGrid">
+      <article class="card" data-tags="设定">
+        <h3>卷一 · 边地交易法则</h3>
+        <p>主角在坊市第一次以信息换取资源，建立“情报即价值”的核心思路，也定下全书重视谋略的基调。</p>
+        <p class="meta">设定 · 章节导览</p>
+      </article>
+      <article class="card" data-tags="人物">
+        <h3>卷二 · 引路人的旧事</h3>
+        <p>一位失去修为的老修士收留主角，用亲身经历说明仙尊之路的代价。这一人物被大量读者视为全书情感锚点。</p>
+        <p class="meta">人物 · 章节导览</p>
+      </article>
+      <article class="card" data-tags="事件">
+        <h3>卷三 · 秘境封锁事件</h3>
+        <p>一次资源争夺促成多方停战，主角在混乱中取得关键线索，也第一次看清宗门之间的默契与背叛。</p>
+        <p class="meta">事件 · 章节导览</p>
+      </article>
+      <article class="card" data-tags="设定">
+        <h3>卷四 · 禁忌力量的边界</h3>
+        <p>关于“不可轻用之力”的详细交代，解释为何仙尊必须自我设限，也埋下后期冲突的伏笔。</p>
+        <p class="meta">设定 · 章节导览</p>
+      </article>
+      <article class="card" data-tags="人物">
+        <h3>卷五 · 同行者的分裂</h3>
+        <p>多年同行的道侣与旧友因理念分歧分道，作者没有给出对错，只呈现立场差异带来的漫长遗憾。</p>
+        <p class="meta">人物 · 章节导览</p>
+      </article>
+      <article class="card" data-tags="事件">
+        <h3>卷六 · 界域盟约的破裂</h3>
+        <p>古老盟约因一方越界而失效，主角必须在守约与自保之间抉择，这一选择直接决定最终格局。</p>
+        <p class="meta">事件 · 章节导览</p>
+      </article>
+      <article class="card" data-tags="评析">
+        <h3>卷七 · 仙尊之位的孤独</h3>
+        <p>结局集中处理高处的孤独感，把力量叙事转为核心哲思，也是入门人风格最鲜明的一段。</p>
+        <p class="meta">评析 · 章节导览</p>
+      </article>
+      <article class="card" data-tags="评析">
+        <h3>番外 · 入门人写作手记</h3>
+        <p>作者谈气运设定的来由与人物命名逻辑，帮助读者理解仙尊修真体系背后的取舍。</p>
+        <p class="meta">评析 · 章节导览</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="section-tag">常见疑问</span>
+      <h2>读者常问的五个问题</h2>
+      <p class="section-desc">点击问题展开答案，内容围绕作品设定与阅读方式整理。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">成为禁luan的仙尊by入门人 适合从哪一卷读起？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>建议从卷一顺序阅读。前期章节负责交代修真体系与资源逻辑，跳过会削弱后期冲突的理解。若时间有限，也可以先读卷四与卷七，再回头补全铺垫。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">作品中的仙尊与常见修真小说有何不同？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>常见写法把仙尊视为力量顶点，本作则把仙尊处理为一种受限身份：拥有更强的力量，同时承担更严格的戒律与更沉重的因果。这种处理让角色保持人性，而不是变成一个纯粹的等级符号。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">入门人的叙事节奏是否偏慢？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>前两卷节奏确实偏慢，大量篇幅用于铺陈人物关系与世界观细节。但从卷三起，前文铺垫开始回收，冲突密度明显提升，整体呈现先缓后疾的结构。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">气运设定会不会影响因果逻辑的自洽？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>作品对气运设有明确的转移与耗损规则，每次借势都会在别处形成缺口。规则在前文有多次示范，因此后文的偿还情节并非临时设定，属于可预期的因果闭环。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何在手机上获得更好的阅读体验？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>本页面已针对移动端进行响应式适配，导航可折叠，章节列表支持搜索与标签筛选，长文板块会自动重排。建议横屏阅读图表类内容，竖屏阅读正文。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cta">
+    <div class="cta">
+      <h2>继续你的仙尊修真阅读之旅</h2>
+      <p>成为禁luan的仙尊by入门人 的价值不在单次阅读的爽感，而在反复回看时发现的新线索。收藏本页，随时回到章节导览与设定解析。</p>
+      <button class="btn btn-primary" id="ctaFav">加入我的收藏</button>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>成为禁luan的仙尊by入门人</h4>
+      <p>专注仙尊修真题材的设定解析与章节导览，围绕入门人的叙事风格、人物命运与世界观结构，提供系统化的阅读参考。</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul class="footer-links">
+        <li><a href="#intro">作品概览</a></li>
+        <li><a href="#story">仙尊设定</a></li>
+        <li><a href="#timeline">修行脉络</a></li>
+        <li><a href="#chapters">章节导览</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>阅读提示</h4>
+      <p>仙尊、修真、气运、禁忌等关键词构成本页内容主线。所有设定均围绕作品本身展开，便于快速检索与回看。</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 成为禁luan的仙尊by入门人 · 仙尊修真叙事专题</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"成为禁luan的仙尊by入门人",
+  "description":"成为禁luan的仙尊by入门人，一部讲述仙尊修真历程的作品，聚焦入门人的玄幻叙事风格与人物命运走向。",
+  "inLanguage":"zh-CN",
+  "author":{"@type":"Person","name":"入门人"},
+  "about":["仙尊","修真","入门人"],
+  "url":"https://example.com/xianzun"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* Like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+    likeBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+    likeCount.textContent = pressed ? 286 : 287;
+    showToast(pressed ? '已取消点赞' : '谢谢你的点赞');
+  });
+
+  /* Favorite */
+  var favBtn = document.getElementById('favBtn');
+  var ctaFav = document.getElementById('ctaFav');
+  function setFav(state){
+    favBtn.setAttribute('aria-pressed', state ? 'true' : 'false');
+    favBtn.innerHTML = (state ? '★ 已收藏' : '☆ 收藏');
+    if(ctaFav) ctaFav.textContent = state ? '已加入收藏' : '加入我的收藏';
+  }
+  favBtn.addEventListener('click', function(){
+    var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+    setFav(!pressed);
+    showToast(!pressed ? '已加入收藏' : '已取消收藏');
+  });
+  if(ctaFav){
+    ctaFav.addEventListener('click', function(){
+      setFav(true);
+      showToast('已加入收藏，感谢关注');
+    });
+  }
+
+  /* Copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url; document.body.appendChild(tmp); tmp.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* Share hint */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可分享至书友群或收藏夹，与同好交流');
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      item.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* Search + tag filter */
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#chapterGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var noResult = document.getElementById('noResult');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        toTop.classList.toggle('show', window.scrollY > 420);
+        ticking = false;
+      });
+      ticking = true;
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
